@@ -1,0 +1,10 @@
+{
+  "name": "منصة الحرم الجامعي الذكي",
+  "short_name": "الحرم الذكي",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f5257",
+  "dir": "rtl",
+  "lang": "ar"
+}
